@@ -7,7 +7,7 @@ charset-normalizer==3.3.0
 click==8.1.7
 colorlog==6.7.0
 distlib==0.3.7
-docutils==0.18.1
+docutils==0.23.1
 filelock==4.3.0
 flake8==6.1.0
 idna==3.15
